@@ -1,0 +1,3 @@
+﻿algorithm,version,MLI,CI,E,AG,PSNR,SSIM,seed,note
+clahe,v1,0.1122,0.0688,5.4703,0.0285,11.6267,0.4349,42,Bang do Bai_02; bo do chua khop hoan toan Bảng 1
+gamma,v1,0.1579,0.0727,5.8864,0.0294,13.4332,0.5736,42,Bang do Bai_02; bo do chua khop hoan toan Bảng 1
